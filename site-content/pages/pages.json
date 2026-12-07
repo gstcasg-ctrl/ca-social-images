@@ -1,0 +1,22 @@
+{
+  "home": {
+    "title": "CA Sagar Goyal \u2014 Chartered Accountant in Nangloi, Delhi",
+    "slug": "home",
+    "meta": "Chartered Accountant at Rajendra Park, Nangloi, West Delhi. GST, income tax, TDS, tax audit, ROC compliance and accounting for small and medium businesses."
+  },
+  "services": {
+    "title": "Services \u2014 GST, Income Tax, Audit and Accounting",
+    "slug": "services",
+    "meta": "GST returns and notices, income tax and TDS, tax and statutory audit, bookkeeping in Tally and BUSY, ROC filings, and Singapore company compliance."
+  },
+  "about": {
+    "title": "About CA Sagar Goyal",
+    "slug": "about",
+    "meta": "Chartered Accountant in sole practice at Nangloi, Delhi. Experience in income tax scrutiny, GST assessments and appeals, audit, and Singapore company accounting."
+  },
+  "contact": {
+    "title": "Contact \u2014 CA Sagar Goyal, Nangloi, Delhi",
+    "slug": "contact",
+    "meta": "Office at 91 Rajendra Park, Nangloi, Delhi 110041. Open Monday to Saturday, 11 am to 6 pm. Phone 98114 01041."
+  }
+}
