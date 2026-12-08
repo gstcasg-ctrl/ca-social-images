@@ -203,20 +203,33 @@ function casg_publish_article( $dir ) {
 	}
 
 	/*
-	 * publish_date in meta.json is a plain site-local date. Anchor it at 09:00
-	 * so the article is live before the 09:30 Google Business post links to it.
-	 * A date still in the future becomes a scheduled post rather than a live one.
+	 * publish_date in meta.json is a plain site-local date, anchored at 09:00.
+	 *
+	 * Today's article must go live on this run, whatever the hour: the daily task
+	 * runs at about 06:52 IST, and a post left in 'future' would sit there
+	 * waiting for cron to fire again — which on a quiet site may be hours, long
+	 * after the 09:30 Google Business post has linked to it. So a 09:00 anchor
+	 * that is still ahead of us *on the same day* is clamped to now and
+	 * published. Only a genuinely later date becomes a scheduled post.
 	 */
 	$status        = 'publish';
 	$post_date     = current_time( 'mysql' );
 	$post_date_gmt = get_gmt_from_date( $post_date );
 
 	if ( ! empty( $meta['publish_date'] ) && preg_match( '/^\d{4}-\d{2}-\d{2}$/', (string) $meta['publish_date'] ) ) {
-		$post_date     = $meta['publish_date'] . ' 09:00:00';
-		$post_date_gmt = get_gmt_from_date( $post_date );
-		if ( strtotime( $post_date_gmt . ' +0000' ) > time() ) {
-			$status = 'future';
+		$target  = $meta['publish_date'] . ' 09:00:00';
+		$is_past = strtotime( get_gmt_from_date( $target ) . ' +0000' ) <= time();
+
+		if ( $is_past ) {
+			$post_date = $target;
+		} elseif ( $meta['publish_date'] === current_time( 'Y-m-d' ) ) {
+			$post_date = current_time( 'mysql' ); // Today, but before 09:00 — publish now.
+		} else {
+			$post_date = $target;
+			$status    = 'future';
 		}
+
+		$post_date_gmt = get_gmt_from_date( $post_date );
 	}
 
 	$postarr = array(
