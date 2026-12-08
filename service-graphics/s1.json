@@ -1,0 +1,9 @@
+{"kick":"GST Registration",
+ "title":"Registration ke liye<br><em>kya chahiye</em>",
+ "sub":"Nayi GST registration se pehle itna taiyar rakhiye",
+ "slug":"service_gst-registration",
+ "rows":[
+  {"tag":"1","t":"PAN aur Aadhaar &mdash; proprietor ya partners ke","pill":"Identity","cat":"it"},
+  {"tag":"2","t":"Jagah ka proof &mdash; bijli bill ya rent agreement","pill":"Address","cat":"gst"},
+  {"tag":"3","t":"Bank statement ya cancelled cheque","pill":"Bank","cat":"it"},
+  {"tag":"4","t":"Photograph aur signature","pill":"Basic","cat":"gst"}]}

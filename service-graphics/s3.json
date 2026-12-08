@@ -1,0 +1,9 @@
+{"kick":"Income Tax Return",
+ "title":"ITR se pehle<br><em>ye taiyar</em> rakhiye",
+ "sub":"Zyadatar logon ke liye itni cheezein kaafi hain",
+ "slug":"service_itr-filing",
+ "rows":[
+  {"tag":"1","t":"Form 16 ya saal bhar ki salary detail","pill":"Salary","cat":"it"},
+  {"tag":"2","t":"AIS aur tax credit statement, portal se","pill":"Portal","cat":"gst"},
+  {"tag":"3","t":"Bank interest aur capital gain statement","pill":"Income","cat":"it"},
+  {"tag":"4","t":"Deduction aur investment ke proof","pill":"Deduction","cat":"gst"}]}

@@ -1,0 +1,8 @@
+{"kick":"GST Compliance",
+ "title":"Har mahine ka<br><em>GST cycle</em>",
+ "sub":"Monthly filers ke liye &middot; pichhle mahine ka data",
+ "slug":"service_gst-compliance",
+ "rows":[
+  {"d":"11","dsub":"Tarikh","t":"GSTR-1 &mdash; sales ka poora detail","pill":"Sales","cat":"gst"},
+  {"d":"20","dsub":"Tarikh","t":"GSTR-3B &mdash; tax payment ke saath","pill":"Payment","cat":"gst"},
+  {"tag":"PEHLE","t":"GSTR-2B milaaiye, tabhi ITC claim kijiye","pill":"ITC","cat":"it"}]}
