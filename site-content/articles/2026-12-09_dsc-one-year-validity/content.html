@@ -1,0 +1,144 @@
+<p><strong>From 8 December 2026, no Certifying Authority in India may issue a fresh Digital Signature Certificate valid for more than one year. The two-year and three-year DSC are gone &mdash; not from 1 January, not from 31 December, but from the date of the order itself.</strong></p>
+
+<div style="border-left:6px solid #145886;background:#E8EFF4;padding:18px 22px;border-radius:10px;margin:28px 0">
+<p style="margin:0 0 10px 0;font-weight:800;color:#0E3F61;text-transform:uppercase;letter-spacing:1.5px;font-size:13px">In one minute</p>
+<ul style="margin:0;padding-left:20px">
+<li>The Controller of Certifying Authorities issued an Office Order on <strong>8 December 2026</strong> (File No. E-3186222/1366/2026-27).</li>
+<li><strong>Fresh DSCs can now carry a maximum validity of one year.</strong> This applies from the date of the order, not from a future date.</li>
+<li>A separate change &mdash; stronger encryption keys, RSA 4096 instead of RSA 2048 &mdash; applies to fresh DSCs <strong>from 1 January 2027</strong>.</li>
+<li>The order says nothing about DSCs already issued. A two-year or three-year DSC already in your hand is not cancelled by this order.</li>
+</ul>
+</div>
+
+<h2>Who should read this</h2>
+<p>A Digital Signature Certificate is the electronic equivalent of your signature. It sits on a USB token and is what you use to file with the MCA, sign a GST registration, file an income tax return for a company, or submit a tender. If you are a company director, a partner in an LLP, an auditor, or anyone who signs filings electronically, this order changes how often you will be renewing that token.</p>
+<p>If you do not own a DSC and do not sign electronic filings, you can stop reading here. Nothing in this order affects you.</p>
+
+<h2>What the CCA order of 8 December 2026 actually changes</h2>
+<p>The Office of the Controller of Certifying Authorities, under the Ministry of Electronics and Information Technology, issued the order to all licensed Certifying Authorities. The reason given is the pace of advances in artificial intelligence, high-performance computing and code-breaking technique, which the CCA says makes the existing key sizes worth strengthening before they are actually at risk.</p>
+<p>Two separate things change. People are mixing them up, so take them one at a time.</p>
+
+<h3>Change one: certificates get stronger keys</h3>
+<p>The &ldquo;key&rdquo; is the mathematical lock behind your signature. A bigger key is harder to break. The order raises the required size:</p>
+
+<table>
+<thead>
+<tr><th>Certificate category</th><th>Existing key</th><th>Revised key</th></tr>
+</thead>
+<tbody>
+<tr><td>CA Signing Certificate &ndash; RSA</td><td>RSA 2048</td><td>RSA 4096</td></tr>
+<tr><td><strong>End-User DSC &ndash; RSA</strong> (yours)</td><td>RSA 2048</td><td><strong>RSA 4096</strong></td></tr>
+<tr><td>CA Signing Certificate &ndash; ECC</td><td>P-256</td><td>P-384</td></tr>
+<tr><td><strong>End-User DSC &ndash; ECC</strong> (yours)</td><td>P-256</td><td><strong>P-384</strong></td></tr>
+<tr><td>Internal CA infrastructure certificates &ndash; RSA</td><td>RSA 2048</td><td>RSA 4096</td></tr>
+</tbody>
+</table>
+
+<p>Certifying Authorities must stop issuing fresh DSCs on the weaker RSA 2048 and ECC P-256 keys. The order states that this restriction applies to all fresh DSC issuance <strong>with effect from 1 January 2027</strong>.</p>
+
+<h3>Change two: validity drops to one year</h3>
+<p>Paragraph 3.5 of the order is the part that touches every signer. It says that in view of the planned migration to post-quantum cryptography, all licensed Certifying Authorities shall, <strong>with effect from the date of issuance of this Order</strong>, issue fresh end-user Digital Signature Certificates with a maximum validity period of one year only.</p>
+<p>The date of issuance of the order is 8 December 2026. So the one-year cap is already in force.</p>
+
+<div style="border-left:6px solid #F37920;background:#FEF1E7;padding:18px 22px;border-radius:10px;margin:28px 0">
+<p style="margin:0 0 8px 0;font-weight:800;color:#B3540E;text-transform:uppercase;letter-spacing:1.5px;font-size:13px">The message doing the rounds is wrong</p>
+<p style="margin:0">Several forwards say two-year and three-year DSCs remain available until 31 December 2026 and that you should buy one before the window shuts. <strong>There is no such window.</strong> The one-year cap took effect on 8 December 2026. The 1 January 2027 date in the order belongs to the key-size change, not to validity. If somebody offers you a three-year DSC today, ask which paragraph of this order permits it.</p>
+</div>
+
+<h2>Three dates, three different things</h2>
+
+<table>
+<thead>
+<tr><th>Date</th><th>What happens</th><th>Who it applies to</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>8 December 2026</strong></td><td>Fresh DSCs capped at one year validity</td><td>Everyone buying or renewing a DSC</td></tr>
+<tr><td>18 December 2026</td><td>CAs submit revised Certificate Signing Requests to the CCA</td><td>Certifying Authorities only</td></tr>
+<tr><td>30 December 2026</td><td>CAs file a compliance report with the CCA</td><td>Certifying Authorities only</td></tr>
+<tr><td><strong>1 January 2027</strong></td><td>Fresh DSCs must use RSA 4096 or ECC P-384</td><td>Everyone buying or renewing a DSC</td></tr>
+</tbody>
+</table>
+
+<svg viewBox="0 0 900 250" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;margin:30px 0;font-family:Arial,Helvetica,sans-serif" role="img" aria-label="Timeline of the CCA order dates from 8 December 2026 to 1 January 2027">
+  <line x1="70" y1="120" x2="830" y2="120" stroke="#C8D3DC" stroke-width="4"/>
+  <circle cx="130" cy="120" r="13" fill="#F37920"/>
+  <circle cx="350" cy="120" r="10" fill="#9BAEBC"/>
+  <circle cx="550" cy="120" r="10" fill="#9BAEBC"/>
+  <circle cx="770" cy="120" r="13" fill="#145886"/>
+  <text x="130" y="68" text-anchor="middle" font-size="19" font-weight="bold" fill="#B3540E">8 Dec 2026</text>
+  <text x="130" y="92" text-anchor="middle" font-size="16" fill="#3C4A56">one-year cap</text>
+  <text x="130" y="160" text-anchor="middle" font-size="15" fill="#3C4A56">affects you</text>
+  <text x="350" y="160" text-anchor="middle" font-size="17" font-weight="bold" fill="#3C4A56">18 Dec 2026</text>
+  <text x="350" y="182" text-anchor="middle" font-size="15" fill="#6A7580">CAs send CSRs</text>
+  <text x="550" y="160" text-anchor="middle" font-size="17" font-weight="bold" fill="#3C4A56">30 Dec 2026</text>
+  <text x="550" y="182" text-anchor="middle" font-size="15" fill="#6A7580">CA compliance report</text>
+  <text x="770" y="68" text-anchor="middle" font-size="19" font-weight="bold" fill="#0E3F61">1 Jan 2027</text>
+  <text x="770" y="92" text-anchor="middle" font-size="16" fill="#3C4A56">RSA 4096 only</text>
+  <text x="770" y="160" text-anchor="middle" font-size="15" fill="#3C4A56">affects you</text>
+</svg>
+
+<h2>Does my existing DSC stop working?</h2>
+<p>The order governs <strong>fresh issuance</strong>. It directs Certifying Authorities on what they may issue from now on. It does not say anything about certificates already issued, and it does not revoke or shorten them.</p>
+<p>So a three-year DSC bought in, say, March 2026 and running until March 2029 is not touched by this order. When it does expire, the replacement will be a one-year certificate.</p>
+<p>One honest caveat: this is what the order says. If a Certifying Authority later issues its own instruction about certificates already in the field, that would be a separate matter and worth watching.</p>
+
+<h2>What it means in practice</h2>
+<p>The change is not dramatic on any single day. It is the repetition that costs. Consider a private limited company with three directors, each holding a DSC.</p>
+
+<table>
+<thead>
+<tr><th>Over a three-year period</th><th>Earlier, on a 3-year DSC</th><th>Now, on a 1-year DSC</th></tr>
+</thead>
+<tbody>
+<tr><td>Purchases or renewals per director</td><td>1</td><td>3</td></tr>
+<tr><td>Purchases or renewals for the company</td><td>3</td><td><strong>9</strong></td></tr>
+<tr><td>Video KYC rounds per director</td><td>1</td><td>3</td></tr>
+<tr><td>Expiry dates to track</td><td>3</td><td>9</td></tr>
+</tbody>
+</table>
+
+<p>Three times the renewals, three times the video verification, three times the chance that a certificate quietly expires in the middle of a filing week. The cost of the token itself is the smaller part of this. The real cost is a director travelling, unreachable, or simply busy on the day the DSC lapses and a form is due.</p>
+
+<h2>What a business should do now</h2>
+<ul>
+<li><strong>Write down the expiry date of every DSC in the business</strong> &mdash; each director, each partner, each authorised signatory. Most firms do not have this list anywhere.</li>
+<li><strong>Set a reminder 30 days before each expiry</strong>, not on the day. Video KYC and token despatch take a few days.</li>
+<li><strong>Do not rush to buy on an expiry scare.</strong> There is no deadline on 31 December for the ordinary signer. Renew when your certificate is actually near its end.</li>
+<li><strong>Keep the token itself safe.</strong> A DSC cannot be re-downloaded onto a new token once issued; a lost token means buying again.</li>
+<li>If a DSC expires during a compliance season &mdash; the <a href="https://casagargoyal.in/gstr-9-annual-return-fy-2025-26-due-31-december-2026/">GSTR-9 annual return deadline of 31 December</a> or the <a href="https://casagargoyal.in/advance-tax-third-instalment-15-december-2026/">advance tax instalment on 15 December</a> &mdash; renew it before the season, not during it.</li>
+</ul>
+
+<h2>Common mistakes</h2>
+<ul>
+<li><strong>Believing the 31 December forward.</strong> The two- and three-year DSC stopped on 8 December, and no purchase today restores it.</li>
+<li><strong>Buying a new DSC when the old one still has a year to run.</strong> The order does not require it.</li>
+<li><strong>Treating 1 January 2027 as a validity date.</strong> It is a key-size date.</li>
+<li><strong>Letting one director handle every filing.</strong> When that single DSC expires, everything stops at once.</li>
+<li><strong>Assuming a renewal is instant.</strong> It is a fresh issuance with fresh verification, not a switch somebody flips.</li>
+</ul>
+
+<h2>Frequently asked questions</h2>
+
+<h3>From what date can a DSC be issued for only one year?</h3>
+<p>From 8 December 2026, the date of the CCA Office Order. The order directs all licensed Certifying Authorities to issue fresh end-user Digital Signature Certificates with a maximum validity period of one year only, with effect from the date of issuance of the order.</p>
+
+<h3>Can I still buy a two-year or three-year DSC before 31 December 2026?</h3>
+<p>No. The one-year cap applies from 8 December 2026. The 31 December date appearing in circulated messages does not come from the CCA order. The dates in the order are 18 December 2026 and 30 December 2026, and both are obligations on Certifying Authorities, not on signers.</p>
+
+<h3>Why has the validity been reduced to one year?</h3>
+<p>The order gives the reason in paragraph 3.5: the planned migration to post-quantum cryptography based digital signatures. Shorter certificates let the whole system move to new cryptography faster, because every certificate is replaced within a year rather than carried for three.</p>
+
+<h3>Does my current two-year or three-year DSC become invalid?</h3>
+<p>The CCA order of 8 December 2026 deals with fresh issuance by Certifying Authorities. It contains no direction to revoke or shorten certificates already issued.</p>
+
+<h3>What changes on 1 January 2027?</h3>
+<p>From 1 January 2027, Certifying Authorities must stop issuing fresh DSCs that use RSA 2048-bit keys or ECC P-256 keys. Fresh certificates must use RSA 4096 or ECC P-384. This is a change in encryption strength and is separate from the validity period.</p>
+
+<h3>Will the stronger key work with the portals I file on?</h3>
+<p>The order directs Certifying Authorities to assess their cryptographic assets and ensure compatibility across certificate issuance, validation and relying-party interfaces. Compatibility across government portals is therefore part of what the CCA has asked the authorities to confirm.</p>
+
+<div style="border-top:3px solid #145886;margin-top:40px;padding-top:20px">
+<p style="font-size:15px;color:#6A7580;margin:0 0 14px 0"><em>This note explains, in general terms, the Office Order of the Office of the Controller of Certifying Authorities, Ministry of Electronics and Information Technology, File No. E-3186222/1366/2026-27, dated 8 December 2026, signed by the Deputy Controller (Technology) and addressed to all Certifying Authorities. The order itself has been read directly and every date and figure above is taken from its text. Because the order is one day old at the time of writing, it has not yet been covered in professional commentary, and nothing here rests on a secondary summary. It is not advice on any particular case; how a renewal is handled should be checked with your Certifying Authority.</em></p>
+<p style="margin:0;font-weight:800;color:#0E3F61;font-size:18px">CA Sagar Goyal</p>
+<p style="margin:4px 0 0 0;color:#6A7580;font-size:15px">Chartered Accountant &middot; 91 Rajendra Park, Nangloi, Delhi 110041<br>98114 01041 &middot; mail.casagar@gmail.com &middot; casagargoyal.in</p>
+</div>

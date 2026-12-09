@@ -1,0 +1,38 @@
+{
+  "title": "DSC Validity Cut to One Year: What the CCA Order of 8 December 2026 Says",
+  "slug": "dsc-one-year-validity-cca-order-8-december-2026",
+  "meta_description": "The CCA capped fresh Digital Signature Certificates at one year validity from 8 December 2026, and requires RSA 4096 keys from 1 January 2027. What changed, what did not, and why the 31 December forward is wrong.",
+  "focus_keyword": "DSC one year validity CCA order",
+  "category": "Compliance",
+  "tags": [
+    "Digital Signature Certificate",
+    "DSC",
+    "CCA",
+    "MeitY",
+    "RSA 4096",
+    "Certifying Authority"
+  ],
+  "publish_date": "2026-12-09",
+  "faq": [
+    [
+      "From what date can a DSC be issued for only one year?",
+      "From 8 December 2026, the date of the CCA Office Order. The order directs all licensed Certifying Authorities to issue fresh end-user Digital Signature Certificates with a maximum validity period of one year only, with effect from the date of issuance of the order."
+    ],
+    [
+      "Can I still buy a two-year or three-year DSC before 31 December 2026?",
+      "No. The one-year cap applies from 8 December 2026. The 31 December date appearing in circulated messages does not come from the CCA order. The dates in the order are 18 December 2026 and 30 December 2026, and both are obligations on Certifying Authorities, not on signers."
+    ],
+    [
+      "Why has the validity been reduced to one year?",
+      "The order gives the reason in paragraph 3.5: the planned migration to post-quantum cryptography based digital signatures. Shorter certificates let the whole system move to new cryptography faster, because every certificate is replaced within a year rather than carried for three."
+    ],
+    [
+      "Does my current two-year or three-year DSC become invalid?",
+      "The CCA order of 8 December 2026 deals with fresh issuance by Certifying Authorities. It contains no direction to revoke or shorten certificates already issued."
+    ],
+    [
+      "What changes on 1 January 2027?",
+      "From 1 January 2027, Certifying Authorities must stop issuing fresh DSCs that use RSA 2048-bit keys or ECC P-256 keys. Fresh certificates must use RSA 4096 or ECC P-384. This is a change in encryption strength and is separate from the validity period."
+    ]
+  ]
+}
