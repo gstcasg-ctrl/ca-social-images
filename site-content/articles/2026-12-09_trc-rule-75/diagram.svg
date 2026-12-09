@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 620" role="img" aria-label="Which form a non-resident files to claim treaty relief from 4 December 2026" style="max-width:100%;height:auto;font-family:Inter,Arial,sans-serif">
+<defs><marker id="a2" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#6A7580"/></marker></defs>
+<rect width="760" height="620" fill="#FFFFFF"/>
+<rect x="190" y="14" width="380" height="56" rx="14" fill="#E8F0F7" stroke="#145886" stroke-width="2"/>
+<text x="380" y="40" text-anchor="middle" font-size="17" font-weight="700" fill="#0E3F61">Non-resident claiming relief under a</text>
+<text x="380" y="60" text-anchor="middle" font-size="17" font-weight="700" fill="#0E3F61">tax treaty (DTAA)</text>
+<line x1="380" y1="70" x2="380" y2="100" stroke="#6A7580" stroke-width="2" marker-end="url(#a2)"/>
+<rect x="210" y="102" width="340" height="46" rx="14" fill="#F6F8FA" stroke="#DEE5EB" stroke-width="2"/>
+<text x="380" y="131" text-anchor="middle" font-size="16" font-weight="650" fill="#1F2933">Tax Residency Certificate is needed in every case</text>
+<line x1="380" y1="148" x2="380" y2="178" stroke="#6A7580" stroke-width="2" marker-end="url(#a2)"/>
+<polygon points="380,180 620,250 380,320 140,250" fill="#FEF1E7" stroke="#F37920" stroke-width="2"/>
+<text x="380" y="238" text-anchor="middle" font-size="16" font-weight="800" fill="#B3540E">Is the income from selling</text>
+<text x="380" y="259" text-anchor="middle" font-size="16" font-weight="800" fill="#B3540E">an investment made before</text>
+<text x="380" y="280" text-anchor="middle" font-size="16" font-weight="800" fill="#B3540E">1 April 2017?</text>
+<line x1="140" y1="250" x2="86" y2="250" stroke="#6A7580" stroke-width="2"/>
+<line x1="86" y1="250" x2="86" y2="356" stroke="#6A7580" stroke-width="2" marker-end="url(#a2)"/>
+<text x="112" y="241" text-anchor="middle" font-size="14" font-weight="800" fill="#B3540E">YES</text>
+<rect x="14" y="358" width="300" height="84" rx="14" fill="#FEF1E7" stroke="#F37920" stroke-width="2"/>
+<text x="164" y="388" text-anchor="middle" font-size="17" font-weight="850" fill="#B3540E">TRC + Form 41A</text>
+<text x="164" y="412" text-anchor="middle" font-size="14" font-weight="650" fill="#B3540E">Papers complete, and the officer</text>
+<text x="164" y="430" text-anchor="middle" font-size="14" font-weight="650" fill="#B3540E">must accept residence that year</text>
+<line x1="620" y1="250" x2="674" y2="250" stroke="#6A7580" stroke-width="2"/>
+<line x1="674" y1="250" x2="674" y2="356" stroke="#6A7580" stroke-width="2" marker-end="url(#a2)"/>
+<text x="648" y="241" text-anchor="middle" font-size="14" font-weight="800" fill="#145886">NO</text>
+<rect x="446" y="358" width="300" height="84" rx="14" fill="#E8F0F7" stroke="#145886" stroke-width="2"/>
+<text x="596" y="388" text-anchor="middle" font-size="17" font-weight="850" fill="#0E3F61">TRC + Form 41</text>
+<text x="596" y="412" text-anchor="middle" font-size="14" font-weight="650" fill="#145886">Later investments, and dividend,</text>
+<text x="596" y="430" text-anchor="middle" font-size="14" font-weight="650" fill="#145886">interest, royalty or fees</text>
+<rect x="60" y="486" width="640" height="112" rx="14" fill="#EAF6E8" stroke="#3E9B3A" stroke-width="2.5"/>
+<text x="380" y="516" text-anchor="middle" font-size="16" font-weight="850" fill="#2B7A28">For an OLD year still under assessment (AY 2026-27 or earlier)</text>
+<text x="380" y="544" text-anchor="middle" font-size="15" font-weight="650" fill="#2B7A28">The same checking applies, with two changes in wording:</text>
+<text x="380" y="568" text-anchor="middle" font-size="15" font-weight="800" fill="#2B7A28">Form 41A is read as Form 10F</text>
+<text x="380" y="588" text-anchor="middle" font-size="15" font-weight="650" fill="#2B7A28">and Form 41 as the same information given to the officer</text>
+</svg>
