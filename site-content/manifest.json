@@ -2,6 +2,7 @@
   "version": 1,
   "note": "Articles for casagargoyal.in, oldest first. The CASG Article Sync plugin reads this hourly and publishes any folder it has not published before. Add a folder name here only once its content.html and meta.json are committed.",
   "articles": [
-    "2026-12-07_advance-tax"
+    "2026-12-07_advance-tax",
+    "2026-12-09_gstr-9-annual-return"
   ]
 }
