@@ -1,0 +1,38 @@
+{
+  "title": "RCM Self-Invoice Needs an IRN from 1 January 2027: RCMDOM, RCMIMP and Who Is Covered",
+  "slug": "rcm-self-invoice-irn-e-invoice-1-january-2027",
+  "meta_description": "From 1 January 2027 a reverse-charge self-invoice needs an IRN. Who is covered, what RCMDOM and RCMIMP mean, and which purchases are not affected.",
+  "focus_keyword": "RCM self-invoice IRN 1 January 2027",
+  "category": "GST",
+  "tags": [
+    "e-invoice",
+    "reverse charge",
+    "IRN",
+    "RCMDOM",
+    "RCMIMP",
+    "Delhi traders"
+  ],
+  "publish_date": "2026-12-14",
+  "faq": [
+    [
+      "From which date is an IRN needed on a reverse-charge self-invoice?",
+      "From 1 January 2027, under Notification No. 04/2026-Central Tax dated 26 October 2026. The portal accepts these documents from 15 December 2026, and generation is voluntary from 15 to 31 December 2026."
+    ],
+    [
+      "Who has to generate an IRN on a self-invoice?",
+      "A registered person whose aggregate annual turnover crossed Rs 5 crore in any financial year from 2017-18 onwards, and who is not in one of the categories exempt from e-invoicing such as banks, insurers, goods transport agencies, passenger transport operators, multiplex cinema operators, Special Economic Zone units and government departments."
+    ],
+    [
+      "Does this apply to freight bills from my transporter?",
+      "Only if the transporter is unregistered. Where the goods transport agency is registered, the transport agency issues the invoice and the buyer raises no self-invoice, so no IRN arises on that purchase."
+    ],
+    [
+      "Is import of goods covered by this change?",
+      "No. Import of goods is not covered. IGST on imported goods is paid at customs and the Bill of Entry remains the document. Only import of services, reported under the code RCMIMP, is covered."
+    ],
+    [
+      "What happens if a self-invoice is made without an IRN after 1 January 2027?",
+      "Rule 48(5) of the Central Goods and Services Tax Rules, 2017 provides that an invoice issued otherwise than in the manner specified in rule 48(4) shall not be treated as an invoice. The reverse-charge tax remains payable, and the input tax credit claimed on that supply rests on a document the rule does not recognise."
+    ]
+  ]
+}
