@@ -1,0 +1,37 @@
+{
+  "title": "GSTR-2B and IMS for November 2026: Accept, Reject or Pending Before 20 December",
+  "slug": "ims-gstr-2b-november-2026-gstr-3b-20-december",
+  "meta_description": "GSTR-2B for November 2026 comes on 14 December. When to accept, reject or keep a bill pending in IMS before filing GSTR-3B by 20 December 2026.",
+  "focus_keyword": "IMS GSTR-2B November 2026",
+  "category": "GST",
+  "tags": [
+    "IMS",
+    "GSTR-2B",
+    "GSTR-3B",
+    "input tax credit",
+    "Delhi traders"
+  ],
+  "publish_date": "2026-12-14",
+  "faq": [
+    [
+      "When is GSTR-2B for November 2026 generated?",
+      "The draft GSTR-2B for November 2026 is made available to monthly filers on 14 December 2026, the 14th of the following month."
+    ],
+    [
+      "Is it compulsory to accept every bill in IMS?",
+      "No. A bill with no action is deemed accepted when GSTR-2B is generated. Action is needed to reject a bill or to keep it pending."
+    ],
+    [
+      "Can an IMS action be changed after 14 December 2026?",
+      "Yes. An action can be taken or changed until the GSTR-3B for November 2026 is filed, and GSTR-2B then has to be recomputed from the IMS dashboard."
+    ],
+    [
+      "What happens to a pending invoice?",
+      "A pending invoice stays on the IMS dashboard and is left out of GSTR-2B and GSTR-3B until it is accepted or rejected, within the time limit in section 16(4) of the CGST Act, 2017."
+    ],
+    [
+      "What is the due date of GSTR-3B for November 2026?",
+      "For monthly filers the GSTR-3B for November 2026 is due on 20 December 2026, under rule 61(1) of the CGST Rules, 2017. The date falls on a Sunday."
+    ]
+  ]
+}
