@@ -1,0 +1,160 @@
+<p><strong>Work out exactly what a late GSTR-3B or GSTR-1 costs: the late fee under section 47 of the Central Goods and Services Tax Act, 2017, capped by turnover, plus interest under section 50 on the tax paid late in cash.</strong> Enter the dates and the amount below. Nothing is sent anywhere; the calculation runs in your own browser.</p>
+
+<div id="casg-lfc" style="border:1px solid #D8E1E9;border-radius:16px;overflow:hidden;margin:28px 0;font-family:Inter,system-ui,sans-serif">
+<div style="background:#0E3F61;padding:18px 22px">
+<div style="color:#F9A96A;font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase">Calculator</div>
+<div style="color:#fff;font-size:21px;font-weight:800;margin-top:3px">GST late fee and interest</div>
+</div>
+<div style="padding:22px;background:#F8FAFC">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px">
+<label style="display:block"><span style="display:block;font-size:13px;font-weight:700;color:#53626F;margin-bottom:6px">Return</span>
+<select id="lfcRet" style="width:100%;padding:11px 12px;border:1px solid #CBD5E0;border-radius:9px;font-size:16px;background:#fff;color:#1F2933">
+<option value="3b">GSTR-3B</option><option value="r1">GSTR-1</option></select></label>
+<label style="display:block"><span style="display:block;font-size:13px;font-weight:700;color:#53626F;margin-bottom:6px">Turnover last year</span>
+<select id="lfcTo" style="width:100%;padding:11px 12px;border:1px solid #CBD5E0;border-radius:9px;font-size:16px;background:#fff;color:#1F2933">
+<option value="2000">Up to &#8377;1.5 crore</option><option value="5000">&#8377;1.5 crore to &#8377;5 crore</option><option value="10000">Above &#8377;5 crore</option></select></label>
+<label style="display:block"><span style="display:block;font-size:13px;font-weight:700;color:#53626F;margin-bottom:6px">Due date</span>
+<input type="date" id="lfcDue" style="width:100%;padding:11px 12px;border:1px solid #CBD5E0;border-radius:9px;font-size:16px;background:#fff;color:#1F2933"></label>
+<label style="display:block"><span style="display:block;font-size:13px;font-weight:700;color:#53626F;margin-bottom:6px">Date of filing</span>
+<input type="date" id="lfcFil" style="width:100%;padding:11px 12px;border:1px solid #CBD5E0;border-radius:9px;font-size:16px;background:#fff;color:#1F2933"></label>
+</div>
+<div style="margin-top:16px">
+<label style="display:flex;align-items:center;gap:10px;font-size:15px;font-weight:600;color:#1F2933;cursor:pointer">
+<input type="checkbox" id="lfcNil" style="width:19px;height:19px;accent-color:#F37920"> This is a nil return</label>
+</div>
+<div id="lfcCashWrap" style="margin-top:16px">
+<label style="display:block"><span style="display:block;font-size:13px;font-weight:700;color:#53626F;margin-bottom:6px">Tax paid late in cash (&#8377;) &mdash; for interest</span>
+<input type="number" id="lfcCash" min="0" step="1" placeholder="0" style="width:100%;padding:11px 12px;border:1px solid #CBD5E0;border-radius:9px;font-size:16px;background:#fff;color:#1F2933"></label>
+<div style="font-size:12.5px;color:#7A8894;margin-top:6px">The amount actually discharged through the electronic cash ledger, not the gross tax.</div>
+</div>
+</div>
+<div id="lfcOut" style="padding:0 22px 22px;background:#F8FAFC"></div>
+</div>
+
+<h2>How the late fee is worked out</h2>
+
+<p>Section 47 of the Central Goods and Services Tax Act, 2017 charges a fixed amount for every day a return is late. For GSTR-3B and GSTR-1 that is &#8377;50 a day, made up of &#8377;25 under the central Act and &#8377;25 under the state Act. For a nil return it is &#8377;20 a day, &#8377;10 under each Act. The clock runs from the day after the due date to the day the return is actually filed.</p>
+
+<p>The fee does not run forever. Notification No. 19/2021-Central Tax, read with the matching state notification, caps the fee for each return according to aggregate turnover in the preceding financial year.</p>
+
+<figure style="margin:24px 0;overflow-x:auto">
+<table style="width:100%;border-collapse:collapse;font-size:16px">
+<thead><tr style="background:#145886;color:#fff">
+<th style="padding:12px 14px;text-align:left">Case</th>
+<th style="padding:12px 14px;text-align:right">Per day</th>
+<th style="padding:12px 14px;text-align:right">Maximum per return</th>
+<th style="padding:12px 14px;text-align:right">Cap reached in</th></tr></thead>
+<tbody>
+<tr style="border-bottom:1px solid #DCE4EC"><td style="padding:11px 14px">Nil return, any turnover</td><td style="padding:11px 14px;text-align:right">&#8377;20</td><td style="padding:11px 14px;text-align:right">&#8377;500</td><td style="padding:11px 14px;text-align:right">25 days</td></tr>
+<tr style="background:#F5F8FB;border-bottom:1px solid #DCE4EC"><td style="padding:11px 14px">Turnover up to &#8377;1.5 crore</td><td style="padding:11px 14px;text-align:right">&#8377;50</td><td style="padding:11px 14px;text-align:right">&#8377;2,000</td><td style="padding:11px 14px;text-align:right">40 days</td></tr>
+<tr style="border-bottom:1px solid #DCE4EC"><td style="padding:11px 14px">&#8377;1.5 crore to &#8377;5 crore</td><td style="padding:11px 14px;text-align:right">&#8377;50</td><td style="padding:11px 14px;text-align:right">&#8377;5,000</td><td style="padding:11px 14px;text-align:right">100 days</td></tr>
+<tr style="background:#F5F8FB"><td style="padding:11px 14px">Above &#8377;5 crore</td><td style="padding:11px 14px;text-align:right">&#8377;50</td><td style="padding:11px 14px;text-align:right">&#8377;10,000</td><td style="padding:11px 14px;text-align:right">200 days</td></tr>
+</tbody></table>
+</figure>
+
+<p>Two points follow from the table and they are the ones most often got wrong. The cap is per return, not per month of delay, so a return eighteen months late costs the same fee as one that is eight months late. And the nil-return cap of &#8377;500 applies whatever the turnover, so a large business filing a nil return still stops at &#8377;500.</p>
+
+<h2>How the interest is worked out</h2>
+
+<p>Interest is a separate charge and it is not capped. Section 50(1) of the Central Goods and Services Tax Act, 2017 charges interest at the notified rate of 18 per cent a year on tax paid after the due date. Where the return for a period is furnished late, the proviso to section 50(1) limits interest to the part of the liability discharged through the electronic cash ledger, so credit sitting in the electronic credit ledger is not charged interest.</p>
+
+<p>The arithmetic is simple: tax paid late in cash, multiplied by 18 per cent, multiplied by the number of days divided by 365. Because nothing caps it, interest overtakes the late fee quickly on any sizeable liability. On &#8377;1,80,000 paid 120 days late, the late fee may be stuck at &#8377;5,000 while interest is already above &#8377;10,000.</p>
+
+<h2>A worked example</h2>
+
+<p>A Delhi trader with turnover of &#8377;3 crore in the preceding year has to file GSTR-3B for November 2026 by 20 December 2026 but files it on 10 February 2027, paying &#8377;1,20,000 of tax through the cash ledger.</p>
+
+<figure style="margin:24px 0;overflow-x:auto">
+<table style="width:100%;border-collapse:collapse;font-size:16px">
+<thead><tr style="background:#0E3F61;color:#fff">
+<th style="padding:12px 14px;text-align:left">Step</th><th style="padding:12px 14px;text-align:right">Working</th><th style="padding:12px 14px;text-align:right">Amount</th></tr></thead>
+<tbody>
+<tr style="border-bottom:1px solid #DCE4EC"><td style="padding:11px 14px">Days late</td><td style="padding:11px 14px;text-align:right">21 Dec to 10 Feb</td><td style="padding:11px 14px;text-align:right">52</td></tr>
+<tr style="background:#F5F8FB;border-bottom:1px solid #DCE4EC"><td style="padding:11px 14px">Late fee before cap</td><td style="padding:11px 14px;text-align:right">52 &times; &#8377;50</td><td style="padding:11px 14px;text-align:right">&#8377;2,600</td></tr>
+<tr style="border-bottom:1px solid #DCE4EC"><td style="padding:11px 14px">Cap for this slab</td><td style="padding:11px 14px;text-align:right">&#8377;1.5&ndash;5 crore</td><td style="padding:11px 14px;text-align:right">&#8377;5,000</td></tr>
+<tr style="background:#F5F8FB;border-bottom:1px solid #DCE4EC"><td style="padding:11px 14px">Late fee payable</td><td style="padding:11px 14px;text-align:right">cap not reached</td><td style="padding:11px 14px;text-align:right">&#8377;2,600</td></tr>
+<tr style="border-bottom:1px solid #DCE4EC"><td style="padding:11px 14px">Interest</td><td style="padding:11px 14px;text-align:right">1,20,000 &times; 18% &times; 52/365</td><td style="padding:11px 14px;text-align:right">&#8377;3,077</td></tr>
+<tr style="font-weight:800;background:#E8F0F7"><td style="padding:12px 14px">Total extra cost</td><td style="padding:12px 14px;text-align:right">&mdash;</td><td style="padding:12px 14px;text-align:right">&#8377;5,677</td></tr>
+</tbody></table>
+</figure>
+
+<h2>Common mistakes</h2>
+
+<ul>
+<li>Thinking the daily fee doubles after some months. It does not. It stays at &#8377;50 a day and stops at the cap for the turnover slab.</li>
+<li>Computing interest on the gross tax. Where the return is filed late, interest runs on the part paid through the cash ledger, not on liability set off against credit.</li>
+<li>Forgetting that GSTR-1 carries its own late fee. A late GSTR-1 and a late GSTR-3B for the same period are two separate fees.</li>
+<li>Using these caps for GSTR-9. The annual return has its own caps under a different notification.</li>
+<li>Treating a nil return as free. It is &#8377;20 a day up to &#8377;500.</li>
+<li>Leaving a return unfiled for years. A return not filed within three years of its due date cannot be filed at all, and the input tax credit and the record go with it.</li>
+</ul>
+
+<h2>Frequently asked questions</h2>
+
+<h3>What is the late fee for GSTR-3B?</h3>
+<p>&#8377;50 for each day of delay, made up of &#8377;25 central tax and &#8377;25 state tax, under section 47 of the Central Goods and Services Tax Act, 2017. For a nil return it is &#8377;20 a day. The fee stops at &#8377;500 for a nil return, and at &#8377;2,000, &#8377;5,000 or &#8377;10,000 for other returns depending on turnover in the preceding year.</p>
+
+<h3>Is the late fee capped per return or per month of delay?</h3>
+<p>Per return. Once the cap for the turnover slab is reached, no further late fee accrues on that return however long the delay continues. Interest, however, keeps running.</p>
+
+<h3>What rate of interest applies to late GST payment?</h3>
+<p>18 per cent a year under section 50(1) of the Central Goods and Services Tax Act, 2017, on tax paid after the due date. There is no maximum.</p>
+
+<h3>Is interest charged on tax set off against input tax credit?</h3>
+<p>No, where the return for the period is furnished after the due date. The proviso to section 50(1) confines interest to the portion of the liability discharged through the electronic cash ledger.</p>
+
+<h3>Does a nil return attract a late fee?</h3>
+<p>Yes. A nil GSTR-3B or GSTR-1 filed late attracts &#8377;20 a day, up to &#8377;500 for that return, whatever the turnover.</p>
+
+<h2>Related reading</h2>
+
+<p>Before filing a late GSTR-3B it is worth checking what credit is actually available, which is set out in the note on <a href="https://casagargoyal.in/ims-gstr-2b-november-2026-gstr-3b-20-december/">GSTR-2B and IMS before the 20 December GSTR-3B</a>. Businesses above &#8377;5 crore should also read the note on <a href="https://casagargoyal.in/rcm-self-invoice-irn-e-invoice-1-january-2027/">the IRN requirement on RCM self-invoices from 1 January 2027</a>, and those with an annual return still to file, the note on <a href="https://casagargoyal.in/gstr-9-annual-return-fy-2025-26-due-31-december-2026/">GSTR-9 for FY 2025-26</a>.</p>
+
+<div style="border-top:3px solid #145886;margin-top:40px;padding-top:20px">
+<p style="font-size:15px;color:#6A7580;margin:0 0 14px 0"><em>This calculator and note explain the general position as it stands on 15 December 2026 and are not advice on any particular case. The calculator applies the ordinary late fee and interest only; it does not account for any amnesty scheme, waiver, or a demand raised under section 73 or section 74, and it does not compute the annual return. Section 47 and section 50 of the Central Goods and Services Tax Act, 2017 are stated from the provisions themselves; the turnover-based caps are those notified by Notification No. 19/2021-Central Tax read with the matching state notification. Please confirm the figure against the portal before paying.</em></p>
+<p style="margin:0;font-weight:800;color:#0E3F61;font-size:18px">CA Sagar Goyal</p>
+<p style="margin:4px 0 0 0;color:#6A7580;font-size:15px">Chartered Accountant &middot; 91 Rajendra Park, Nangloi, Delhi 110041<br>98114 01041 &middot; mail.casagar@gmail.com &middot; casagargoyal.in</p>
+</div>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i);};
+var ret=$('lfcRet'),to=$('lfcTo'),due=$('lfcDue'),fil=$('lfcFil'),nil=$('lfcNil'),cash=$('lfcCash'),wrap=$('lfcCashWrap'),out=$('lfcOut');
+if(!out){return;}
+var fmt=function(n){return n.toLocaleString('en-IN',{maximumFractionDigits:0});};
+var row=function(l,v,b){return '<div style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid #E3EAF1;font-size:15.5px'+(b?';font-weight:800;color:#0E3F61;border-bottom:none':';color:#44525E')+'"><span>'+l+'</span><span style="text-align:right;white-space:nowrap">'+v+'</span></div>';};
+var note=function(t){return '<div style="margin-top:12px;font-size:13px;color:#7A8894;line-height:1.5">'+t+'</div>';};
+var calc=function(){
+var isR1=ret.value==='r1';
+wrap.style.display=isR1?'none':'block';
+if(!due.value||!fil.value){out.innerHTML='<div style="background:#fff;border:1px dashed #CBD5E0;border-radius:12px;padding:18px;text-align:center;color:#7A8894;font-size:15px">Enter the due date and the date of filing.</div>';return;}
+var d0=new Date(due.value),d1=new Date(fil.value);
+var days=Math.floor((d1-d0)/86400000);
+if(days<0){out.innerHTML='<div style="background:#FDECEC;border-left:5px solid #D64545;border-radius:10px;padding:16px;color:#8A2F2F;font-size:15px">The filing date is before the due date. Nothing is payable.</div>';return;}
+if(days===0){out.innerHTML='<div style="background:#EAF6EA;border-left:5px solid #3E9B3A;border-radius:10px;padding:16px;color:#2A6A27;font-size:15px;font-weight:600">Filed on the due date. No late fee and no interest.</div>';return;}
+var isNil=nil.checked,rate=isNil?20:50,cap=isNil?500:parseInt(to.value,10);
+var gross=days*rate,fee=Math.min(gross,cap),capped=gross>cap;
+var c=isR1?0:(parseFloat(cash.value)||0);
+var intr=Math.round(c*0.18*days/365);
+var total=fee+intr;
+var h='<div style="background:#fff;border:1px solid #D8E1E9;border-radius:12px;padding:18px 20px">';
+h+=row('Days late',fmt(days)+(days===1?' day':' days'));
+h+=row('Rate applied','&#8377;'+rate+' per day'+(isNil?' (nil)':''));
+h+=row('Late fee before cap','&#8377;'+fmt(gross));
+h+=row('Cap for this case','&#8377;'+fmt(cap));
+h+=row('Late fee payable','&#8377;'+fmt(fee));
+h+=row('&nbsp;&nbsp;&nbsp;of which CGST / SGST','&#8377;'+fmt(fee/2)+' + &#8377;'+fmt(fee/2));
+if(!isR1){h+=row('Interest at 18% a year','&#8377;'+fmt(intr));}
+h+=row('Total payable in cash','&#8377;'+fmt(total),true);
+h+='</div>';
+if(capped){h+=note('The cap has been reached, so the late fee stops at &#8377;'+fmt(cap)+' for this return however long the delay continues. Interest keeps running.');}
+if(isR1){h+=note('GSTR-1 carries no tax payment, so no interest arises on it. Interest is charged on the tax paid late through GSTR-3B.');}
+else if(c>0){h+=note('Interest is '+fmt(c)+' &times; 18% &times; '+fmt(days)+'/365. It runs on the amount discharged in cash and is not capped.');}
+if(days>1095){h+=note('This return is more than three years past its due date and may no longer be capable of being filed. Please check the portal.');}
+out.innerHTML=h;
+};
+[ret,to,due,fil,nil,cash].forEach(function(e){e.addEventListener('input',calc);e.addEventListener('change',calc);});
+var t=new Date(),p=function(n){return (n<10?'0':'')+n;};
+fil.value=t.getFullYear()+'-'+p(t.getMonth()+1)+'-'+p(t.getDate());
+calc();
+})();
+</script>

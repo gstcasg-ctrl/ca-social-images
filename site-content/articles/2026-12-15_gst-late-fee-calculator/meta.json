@@ -1,0 +1,16 @@
+{
+  "title": "GST Late Fee and Interest Calculator for GSTR-3B and GSTR-1",
+  "slug": "gst-late-fee-interest-calculator",
+  "meta_description": "Work out the late fee and 18% interest on a delayed GSTR-3B or GSTR-1. Enter the dates and amount; the turnover cap is applied automatically.",
+  "focus_keyword": "GST late fee calculator",
+  "category": "GST",
+  "tags": ["GST late fee", "GSTR-3B", "GSTR-1", "interest", "calculator", "section 47", "section 50"],
+  "publish_date": "2026-12-15",
+  "faq": [
+    ["What is the late fee for GSTR-3B?", "Rs 50 for each day of delay, made up of Rs 25 central tax and Rs 25 state tax, under section 47 of the Central Goods and Services Tax Act, 2017. For a nil return it is Rs 20 a day. The fee stops at Rs 500 for a nil return, and at Rs 2,000, Rs 5,000 or Rs 10,000 for other returns depending on turnover in the preceding year."],
+    ["Is the late fee capped per return or per month of delay?", "Per return. Once the cap for the turnover slab is reached, no further late fee accrues on that return however long the delay continues. Interest, however, keeps running."],
+    ["What rate of interest applies to late GST payment?", "18 per cent a year under section 50(1) of the Central Goods and Services Tax Act, 2017, on tax paid after the due date. There is no maximum."],
+    ["Is interest charged on tax set off against input tax credit?", "No, where the return for the period is furnished after the due date. The proviso to section 50(1) confines interest to the portion of the liability discharged through the electronic cash ledger."],
+    ["Does a nil return attract a late fee?", "Yes. A nil GSTR-3B or GSTR-1 filed late attracts Rs 20 a day, up to Rs 500 for that return, whatever the turnover."]
+  ]
+}
