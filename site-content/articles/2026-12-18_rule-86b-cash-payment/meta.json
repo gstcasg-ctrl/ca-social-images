@@ -1,0 +1,23 @@
+{
+  "title": "GST Rule 86B: Pay 1% in Cash if Monthly Taxable Sales Exceed Rs 50 Lakh",
+  "slug": "rule-86b-gst-1-percent-cash-monthly-sales-50-lakh",
+  "meta_description": "Rule 86B of the CGST Rules: when monthly taxable sales pass Rs 50 lakh, at least 1% of output tax must be paid in cash. Exceptions, a worked example and what to keep ready.",
+  "focus_keyword": "GST Rule 86B",
+  "category": "GST",
+  "tags": [
+    "Rule 86B",
+    "GST",
+    "electronic credit ledger",
+    "input tax credit",
+    "GSTR-3B",
+    "Delhi traders"
+  ],
+  "publish_date": "2026-12-18",
+  "faq": [
+    ["What is Rule 86B of the CGST Rules, 2017?", "Rule 86B restricts the use of the electronic credit ledger. Where taxable supplies, other than exempt and zero-rated supplies, exceed Rs 50 lakh in a month, output tax cannot be paid from the credit ledger beyond 99% of the liability, so at least 1% is paid in cash. It applies from 1 January 2021."],
+    ["Does the Rs 50 lakh limit include exempt sales and exports?", "No. The limit of Rs 50 lakh in a month is tested on taxable supplies other than exempt supplies and zero-rated supplies, such as exports, under Rule 86B of the CGST Rules, 2017."],
+    ["Is the unused input tax credit lost under Rule 86B?", "No. Rule 86B restricts how much credit can be used in one month. Credit that is not used remains in the electronic credit ledger and can be used against output tax in later months."],
+    ["Who is not covered by Rule 86B?", "A registered person who has paid more than Rs 1 lakh income tax in each of the last two financial years for which the return due date has passed, one who received a refund of more than Rs 1 lakh in the preceding year under clause (i) or (ii) of the first proviso to section 54(3), one who has already paid more than 1% of output tax in cash during the financial year, and a Government department, a Public Sector Undertaking, a local authority or a statutory body."],
+    ["Can the restriction under Rule 86B be removed?", "Yes. The Commissioner, or an officer he authorises, may remove the restriction after such verifications and safeguards as he considers fit, as provided in Rule 86B of the CGST Rules, 2017."]
+  ]
+}
