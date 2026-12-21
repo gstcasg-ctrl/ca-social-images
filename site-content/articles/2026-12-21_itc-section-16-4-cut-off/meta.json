@@ -1,0 +1,24 @@
+{
+  "title": "ITC for FY 2025-26: What the 30 November 2026 Cut-Off Under Section 16(4) Means Now",
+  "slug": "itc-fy-2025-26-section-16-4-30-november-2026-cut-off",
+  "meta_description": "Section 16(4) CGST Act: ITC on FY 2025-26 invoices had to be claimed by 30 November 2026. What happens now, a worked example, and the cut-off for FY 2026-27.",
+  "focus_keyword": "section 16(4) ITC time limit",
+  "category": "GST",
+  "tags": [
+    "Section 16(4)",
+    "Input tax credit",
+    "GST",
+    "GSTR-9",
+    "ITC time limit",
+    "Delhi traders"
+  ],
+  "publish_date": "2026-12-21",
+  "faq": [
+    ["What is the last date to claim ITC for FY 2025-26?", "The last date was 30 November 2026, or the date of filing the annual return for FY 2025-26 if that was earlier, under section 16(4) of the CGST Act, 2017."],
+    ["Can ITC on a FY 2025-26 invoice be claimed in the December 2026 GSTR-3B?", "No. A return filed after 30 November 2026 cannot be used to claim ITC on an invoice or debit note of FY 2025-26, because section 16(4) of the CGST Act, 2017 bars the claim after that date."],
+    ["Can missed ITC be claimed through GSTR-9?", "No. GSTR-9 reports and reconciles the credit claimed during the year. It is not a route to claim credit that has become time-barred under section 16(4)."],
+    ["Does the 30 November limit apply to credit notes?", "Yes. Under section 34(2) of the CGST Act, 2017, a credit note has to be declared in the return for the month of issue, not later than 30 November following the end of the financial year or the date of the annual return, whichever is earlier."],
+    ["What is the section 16(4) cut-off for FY 2026-27 invoices?", "The cut-off for invoices of FY 2026-27 is 30 November 2027, unless the annual return for FY 2026-27 is filed earlier, in which case that filing date is the cut-off."],
+    ["Is credit that was reversed and claimed again also barred by section 16(4)?", "Professional commentary says that re-availment under rule 37 of the CGST Rules, 2017, after a supplier is paid following a reversal, is not treated as a fresh claim under the section 16(4) time limit. The rule should be read for the particular case before relying on this."]
+  ]
+}
