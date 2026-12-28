@@ -1,0 +1,40 @@
+{
+  "title": "GST Registration Suspension From 1 April 2027: Rules 21A, 22 and 23A for Non-Filing",
+  "slug": "gst-registration-suspension-cancellation-rules-21a-22-1-april-2027",
+  "meta_description": "From 1 April 2027 the GST portal can suspend a registration after 6 months of non-filing and cancel it in 30 days. Rules 21A, 22, 23A explained.",
+  "focus_keyword": "GST registration suspension",
+  "category": "GST",
+  "tags": [
+    "Rule 21A",
+    "Rule 22",
+    "Rule 23A",
+    "GST registration cancellation",
+    "Notification 05/2026-Central Tax",
+    "GST for traders",
+    "Delhi traders",
+    "GST return filing"
+  ],
+  "publish_date": "2026-12-28",
+  "faq": [
+    [
+      "From which date can the GST portal suspend a registration for non-filing?",
+      "From 1 April 2027. Notification No. 05/2026-Central Tax dated 26 October 2026 substituted Rules 21A and 22 of the CGST Rules with effect from that date, and the CBIC rules pages carry a footnote saying so. Until 31 March 2027, the existing rules continue to apply."
+    ],
+    [
+      "After how many months of non-filing can a GST registration be suspended?",
+      "For a taxpayer filing monthly returns under section 39(1) of the CGST Act, Rule 21A(2)(b) refers to no returns for a continuous period of six months. For a quarterly filer, Rule 21A(2)(c) refers to no returns for a continuous period of two tax periods. For a composition taxpayer, Rule 21A(2)(a) refers to an annual return not filed beyond three months from its due date."
+    ],
+    [
+      "How many days does a taxpayer get after the REG-31 intimation?",
+      "Thirty days. Rule 21A(2) and Rule 21A(4) give 30 days from the date of the intimation in FORM GST REG-31 to furnish the pending returns, and the suspension is then deemed revoked. Rule 22(5) provides for cancellation if the returns are not furnished within 30 days from the date of suspension."
+    ],
+    [
+      "Can a trader issue a tax invoice while the GST registration is suspended?",
+      "No. Rule 21A(3) of the CGST Rules says a person whose registration is suspended shall not make any taxable supply during the period of suspension, and the Explanation says no tax invoice is issued and no tax is charged."
+    ],
+    [
+      "How long does a taxpayer have to apply for revocation after system-based cancellation?",
+      "The text of Notification No. 05/2026-Central Tax provides, in new Rule 23A, for an application in FORM GST REG-21 within 180 days of the deemed cancellation, after all pending returns are filed and tax, interest and late fee are paid. For an officer-ordered cancellation, Rule 23(1) allows 90 days from service of the order, extendable by up to 180 days."
+    ]
+  ]
+}
