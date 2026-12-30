@@ -1,0 +1,40 @@
+{
+  "title": "TDS on Rent Above Rs 50,000 a Month: Section 393 and Form 141 (Income-tax Act 2025)",
+  "slug": "tds-on-rent-above-rs-50000-form-141-income-tax-act-2025",
+  "meta_description": "Rent above Rs 50,000 a month? An individual or HUF tenant deducts 2% TDS under section 393(1), Income-tax Act 2025, and files Form 141. No TAN needed.",
+  "focus_keyword": "TDS on rent",
+  "category": "Income Tax",
+  "tags": [
+    "TDS on rent",
+    "Section 393",
+    "Form 141",
+    "Form 132",
+    "Income-tax Act 2025",
+    "Tenant TDS",
+    "Delhi tenants",
+    "Rent above 50000"
+  ],
+  "publish_date": "2026-12-30",
+  "faq": [
+    [
+      "Who must deduct TDS on rent under section 393(1) Table S. No. 2(i) of the Income-tax Act 2025?",
+      "An individual or HUF who is not covered by Table S. No. 2(ii) of section 393(1) and who pays rent for land or a building. The Income Tax Department's FAQ on TDS on rent says such a person must deduct tax if the rent for a month or part of a month exceeds Rs 50,000 during the tax year."
+    ],
+    [
+      "What is the TDS rate on rent paid by an individual or HUF?",
+      "The rate is 2 percent under section 393(1) Table S. No. 2(i). The FAQ states that the rate is not increased by surcharge or health and education cess. If the landlord's PAN is missing, a higher rate applies, and the TDS cannot exceed the rent for the last month of the tax year or of the tenancy."
+    ],
+    [
+      "Does a tenant need a TAN to deduct TDS on rent?",
+      "No. The Department's FAQ says there is no requirement to apply for or obtain a Tax Deduction or Collection Account Number for this deduction, and a deductor can use the PAN in place of the TAN. Form 141 is filed using the PAN of the deductor."
+    ],
+    [
+      "Which form is used to deposit TDS on rent, and by when?",
+      "Form 141, a challan-cum-statement, paid electronically within 30 days from the last day of the month in which the tax is deducted. Form 141 replaces the earlier Forms 26QB, 26QC, 26QD and 26QE for transactions of Tax Year 2026-27 onwards, according to the Form 141 FAQ."
+    ],
+    [
+      "Does the tenant have to give the landlord a TDS certificate?",
+      "Yes. The tenant issues a certificate in Form 132, within 15 days from the due date of furnishing the Form 141 challan-cum-statement. The Form 141 FAQ says the certificate is downloaded from TRACES and issued to the landlord."
+    ]
+  ]
+}
